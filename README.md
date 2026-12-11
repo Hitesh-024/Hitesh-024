@@ -1,6 +1,6 @@
 ## Hitesh
 
-ML Intern at [Kuppismart](https://YOUR_COMPANY_LINK) · Computer vision on edge devices · LLM agent systems
+ML Intern at [Kuppismart](https://livestockify.com) · Computer vision on edge devices · LLM agent systems
 
 ### Work
 

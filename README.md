@@ -28,4 +28,4 @@ Also: Verilog
 
 ### Links
 
-[LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:hiteshpolepalli@gmail.com)
+[LeetCode](https://leetcode.com/u/Hitesh024/) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:hiteshpolepalli@gmail.com)

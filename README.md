@@ -1,21 +1,31 @@
 ## Hitesh
 
-Software engineer at [Kuppismart](https://YOUR_COMPANY_LINK), building computer vision and data systems for poultry farms.
+ML Intern at [Kuppismart](https://YOUR_COMPANY_LINK) · Computer vision on edge devices · LLM agent systems
 
 ### Work
 
 **LiveStockify — Kuppismart**
-AI-based poultry monitoring. Behaviour analysis (drinking, eating, sitting, standing) from CCTV footage on Raspberry Pi devices, with farm data pipelines on AWS. As a research project supervised by Prof. G S Sesha Chalapathi, I'm also analysing a veterinarian-confirmed chronic respiratory disease (CRD) episode using this farm monitoring data.
+- Per-bird behaviour classification (drinking, eating, sitting, standing) from CCTV video
+- Inference deployed on Raspberry Pi edge devices at farm sites
+- Ingestion and processing pipelines for farm data on AWS
+- Analysis of behaviour signals across a veterinarian-confirmed chronic respiratory disease (CRD) episode
 
 **EdgePlan**
-Plan caching for LLM agents at the wireless edge, building on Agentic Plan Caching. Implementation for a paper with my research mentor.
+- Plan caching for LLM agents at the wireless edge, extending Agentic Plan Caching (APC)
+- Reuses and adapts plan templates from previous agent runs, so fewer plans need full LLM generation
+
+### Upcoming
+
+**Linear DNA unzipping with neural networks**: neural network models of force-induced (linear) unzipping of double-stranded DNA
 
 ### Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,aws,raspberrypi,linux,docker,git&perline=9" />
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,mysql,pytorch,opencv,sklearn,aws,raspberrypi,linux,docker,git&perline=13" />
 </p>
 
-### Contact
+Also: Verilog
 
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
+### Links
+
+[LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:hiteshpolepalli@gmail.com)
